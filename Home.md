@@ -1,4 +1,4 @@
-Welcome to the piinguin - a Snowplow ecosystem micro-service for storing and managing Snowplow PII data. 
+Welcome to the piinguin - a Snowplow ecosystem micro-service for storing and managing Snowplow PII data. This wiki includes some information on the associated snowplow-piinguin-relay project also. 
 
 ## Quick navigation
 
