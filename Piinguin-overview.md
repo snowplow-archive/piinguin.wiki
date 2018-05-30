@@ -19,7 +19,7 @@ The second component is the piinguin-server itself which has to be in the same s
 There is also another component named "piinguin-client" this refers to your own code in which you have made use of either the piinguin-client artifact or another implementation based on the GRPC protocol provided in piinguin. More detail on that under [piinguin][#piinguin].
 
 [snowplow]: https://github.com/snowplow/snowplow
-[components-overview]: /assets/diagram.png
+[components-overview]: https://snowplowanalytics.com/assets/img/blog/2018/05/diagram.png
 [grpc]: https://grpc.io/
 [gdpr-eu]: https://www.eugdpr.org/
 [epidaurus-blog-post]: https://snowplowanalytics.com/blog/2018/02/27/snowplow-r100-epidaurus-released-with-pii-pseudonymization-support/
