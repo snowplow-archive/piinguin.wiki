@@ -12,11 +12,11 @@ The two components sit beside snowplow ans store and serve PII data. Here is a c
 
 ![Components][components-overview]
 
-The first component that receives that data out of the stream is the Piinguin Relay. That is simply an AWS Lambda function which uses the piinguin-client artifact from piinguin to send data to piinguin. You can read more details about this project in [[piinguin technical documentation]] and detailed instructions on how to install and run it under [deploying][#deploying].
+The first component that receives that data out of the stream is the Piinguin Relay. That is simply an AWS Lambda function which uses the piinguin-client artifact from piinguin to send data to piinguin. You can read more details about this project in [[piinguin technical documentation]] and detailed instructions on how to install and run it under [[setting up piinguin]].
 
-The second component is the piinguin-server itself which has to be in the same secure VPC as the Lambda function. In addition it needs to have access to an AWS Dynamo DB table to store the data. You can read more details about this project [below][#piinguin] and detailed instructions on how to install and run it under [deploying][#deploying].
+The second component is the piinguin-server itself which has to be in the same secure VPC as the Lambda function. In addition it needs to have access to an AWS Dynamo DB table to store the data. You can read more details about this project in [[piinguin technical documentation]] and detailed instructions on how to install and run it under [[setting up piinguin]].
 
-There is also another component named "piinguin-client" this refers to your own code in which you have made use of either the piinguin-client artifact or another implementation based on the GRPC protocol provided in piinguin. More detail on that under [piinguin][#piinguin].
+There is also another component named "piinguin-client" this refers to your own code in which you have made use of either the piinguin-client artifact or another implementation based on the GRPC protocol provided in piinguin. More detail on that under [[piinguin technical documentation]].
 
 [snowplow]: https://github.com/snowplow/snowplow
 [components-overview]: https://snowplowanalytics.com/assets/img/blog/2018/05/diagram.png
